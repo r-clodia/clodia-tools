@@ -47,7 +47,10 @@ class ClassificationTests(unittest.TestCase):
                 self.assertEqual(gate.gate_class(v), gate.GATE_WALLS)
 
     def test_scoped_egress_is_symmetric_unlike_the_global_list(self):
-        """`egress.revoke`/`ingress.revoke` (globali) NON sono gated — togliere
+        """router-notebook R17: an agent may PROPOSE the scope's perimeter
+        (`topic.egress_*`/`ingress_*`), only the scope's owner moves it.
+
+        `egress.revoke`/`ingress.revoke` (globali) NON sono gated — togliere
         autorità non richiede consenso. Ma la coppia scoped-al-topic vive sotto
         WALLS, dove aggiunta e rimozione sono trattate identiche (come
         `add_participant`/`remove_participant`): il perimetro è di UNA stanza,

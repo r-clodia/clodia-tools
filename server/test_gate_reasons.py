@@ -193,7 +193,7 @@ class TheShortCircuitIsGoneTests(unittest.TestCase):
 @unittest.skipUnless(_main is not None,
                      f"server.main non importabile: {_MAIN_IMPORT_ERROR}")
 class GateEffectReasonTests(unittest.TestCase):
-    """L'owner deve leggere l'EFFETTO, non solo il nome del verbo (Davide, 13
+    """router-notebook R20 — L'owner deve leggere l'EFFETTO, non solo il nome del verbo (Davide, 13
     set 2026): «content-creator potrà leggere da storage R», non «chiede di
     usare `agents.grant_scoped`»."""
 
